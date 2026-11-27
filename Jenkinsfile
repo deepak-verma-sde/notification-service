@@ -11,7 +11,7 @@ pipeline {
         APP_PORT = '8093'
         HOST_PORT = '8093'
         
-        APP_ACTIVATION_URL = 'http://192.168.31.184:8094/activate/activateAccount'
+        APP_ACTIVATION_URL = 'http://192.168.31.184:8090/activate/activateAccount'
     }
 
     options {
@@ -97,7 +97,7 @@ pipeline {
 			                    -e DB_USERNAME="$DB_USERNAME" \
 			                    -e DB_PASSWORD="$DB_PASSWORD" \
 			                    -e KAFKA_BOOTSTRAP_SERVERS="kafka:29092" \
-			                    -e App_ACTIVATION_URL="$App_ACTIVATION_URL" \
+			                    -e APP_ACTIVATION_URL="$APP_ACTIVATION_URL" \
 			                    "$DOCKER_IMAGE"
 			            '''
 			        }
